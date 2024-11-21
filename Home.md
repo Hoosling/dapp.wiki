@@ -1,1 +1,1 @@
-Welcome to the dapp wiki!
+Dapp Frontend Main Specs - https://github.com/Hoosling/dapp/wiki/Dapp-Specs
