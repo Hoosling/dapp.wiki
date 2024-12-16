@@ -39,7 +39,6 @@ Ver campañas creadas con:
 * Barra de progreso.
 * Tiempo restante.
 * Botón "Donar".
-* Donación
 
 # Donar en una campaña.
 * Especificar monto a donar en criptomoneda.
